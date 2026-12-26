@@ -3,29 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JC4003 NLP 考前复习与模拟卷</title>
+<title>期末冲刺复习站 · JC4001 分布式系统 & JC4003 自然语言处理</title>
 <style>
 *{box-sizing:border-box}
-:root{--green:#00786a;--dark:#096556;--bg:#f4f8f7;--line:#dde7e5;--muted:#657b87;--pale:#e6f4ef;--ink:#163044}
+:root{--green:#00786a;--dark:#096556;--bg:#f4f8f7;--line:#dde7e5;--muted:#657b87;--pale:#e6f4ef;--ink:#163044;--blue:#1d5f8a;--bluebg:#edf6fc;--blueline:#cde3f2}
 body{margin:0;font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
-.wrap{max-width:780px;margin:0 auto;padding:28px 16px 48px}
+.wrap{max-width:820px;margin:0 auto;padding:28px 16px 48px}
 .hero{display:flex;align-items:center;gap:14px;margin-bottom:22px}
 .logo{width:46px;height:46px;flex:none}
-.hero h1{margin:0;font-size:clamp(22px,4.8vw,28px);letter-spacing:-.4px;line-height:1.25}
+.hero h1{margin:0;font-size:clamp(21px,4.8vw,28px);letter-spacing:-.4px;line-height:1.25}
 .hero p{margin:4px 0 0;color:var(--muted);font-size:13.5px}
-.cards{display:grid;gap:14px}
-.card{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 2px 6px rgba(16,43,64,.03);transition:border-color .15s,transform .12s,box-shadow .15s}
+.sec{margin-top:22px}
+.sechead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 11px;padding-left:10px;border-left:4px solid var(--green)}
+.sechead.ds{border-left-color:var(--blue)}
+.sechead h2{margin:0;font-size:16.5px;color:var(--ink)}
+.sechead span{font-size:12.5px;color:var(--muted)}
+.cards{display:grid;gap:13px}
+.card{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px 19px;box-shadow:0 2px 6px rgba(16,43,64,.03);transition:border-color .15s,transform .12s,box-shadow .15s}
 .card:hover{border-color:#63b8aa;box-shadow:0 6px 18px rgba(0,120,106,.08);transform:translateY(-1px)}
+.card.ds:hover{border-color:#5ba0cf;box-shadow:0 6px 18px rgba(29,95,138,.09)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px;flex-wrap:wrap}
 .tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:650;color:var(--green);background:var(--pale);padding:3px 10px;border-radius:7px}
 .tag.hot{background:#086b5e;color:#fff}
+.tag.dshot{background:var(--blue);color:#fff}
 .meta{font-size:12.5px;color:var(--muted);font-weight:550}
-.card h2{margin:0 0 6px;font-size:19px;color:var(--ink);line-height:1.35}
-.card p{margin:0;color:#4a6373;font-size:14px;line-height:1.68}
+.card h3{margin:0 0 6px;font-size:18.5px;color:var(--ink);line-height:1.35}
+.card p{margin:0;color:#4a6373;font-size:13.8px;line-height:1.68}
 .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
 .pills span{font-size:12px;color:#146c65;background:#f2faf7;border:1px solid #d6ede5;border-radius:6px;padding:2px 8px}
+.card.ds .pills span{color:var(--blue);background:var(--bluebg);border-color:var(--blueline)}
 .go{margin-top:12px;font-size:13.5px;font-weight:650;color:var(--green)}
-.note{margin-top:20px;background:#fff8eb;border:1px solid #f4deb3;color:#854613;border-radius:12px;padding:13px 16px;font-size:13.5px;line-height:1.7}
+.card.ds .go{color:var(--blue)}
+.note{margin-top:22px;background:#fff8eb;border:1px solid #f4deb3;color:#854613;border-radius:12px;padding:13px 16px;font-size:13.5px;line-height:1.7}
 .foot{margin-top:22px;text-align:center;color:var(--muted);font-size:12px}
 </style>
 </head>
@@ -34,42 +43,64 @@ body{margin:0;font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFa
   <header class="hero">
     <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="#0b705d"/><path d="M8 12L18.6 16V31L8 27Z" fill="#b7ecd8"/><path d="M21 16L32 12V27L21 31Z" fill="white"/><path d="M20 13Q20 6 29 7Q26 13 20 13" fill="#d2ec83"/><path d="M18 13Q13 13 10 7Q17 7 18 13" fill="white"/></svg>
     <div>
-      <h1>JC4003 NLP 考前复习与模拟卷</h1>
-      <p>手机 / 电脑自适应 · 全 13 组考纲覆盖 · 零跳跃详解 + 抓题眼思维链</p>
+      <h1>期末考前复习与模拟卷总站</h1>
+      <p>手机 / 电脑自适应 · 零跳跃详解 + 抓题眼秒排思维链 + 考点清单打卡</p>
     </div>
   </header>
 
-  <section class="cards">
-    <a class="card" href="./hiyori-v2.html">
-      <div class="top"><span class="tag hot">主力三刷 · 93 题</span><span class="meta">基础卷 + 变式 A + 变式 B</span></div>
-      <h2>Hiyori-v2 三套卷优化版</h2>
-      <p>同题位一键切换基础卷 / 变式 A / 变式 B；已补齐变式全部 54 道单选逐项排错、93 题零跳跃解析、抓题眼→知识点→秒排稳锁思维链、12 道大题手算核对表与自适应交互滑块。</p>
-      <div class="pills"><span>93 题零跳跃详解</span><span>13 专题考点清单</span><span>抓题眼秒排步骤</span><span>自测锁题模式</span></div>
-      <div class="go">进入三套卷练习 →</div>
-    </a>
+  <section class="sec">
+    <div class="sechead ds">
+      <h2>JC4001 · 分布式系统 (Distributed Systems)</h2>
+      <span>8 大专题 · 126 题</span>
+    </div>
+    <div class="cards">
+      <a class="card ds" href="./ds-hiyori-v2.html">
+        <div class="top"><span class="tag dshot">DS 主力三刷 · 126 题</span><span class="meta">基础卷 + 变式 A + 变式 B</span></div>
+        <h3>分布式系统 Hiyori-v2 三套卷优化版</h3>
+        <p>每卷含 20 单选 + 20 判断 + 2 道综合大题，同题位一键切换三套卷；已补齐 120 道客观题逐项排错与零跳跃详解、抓题眼→知识点→秒排稳锁思维链、6 道大题双语范答、9 个交互实验与 8 专题 42 项考点清单。</p>
+        <div class="pills"><span>126 题零跳跃详解</span><span>8 专题考点清单</span><span>抓题眼秒排步骤</span><span>9 个交互实验</span></div>
+        <div class="go">进入分布式三套卷 →</div>
+      </a>
+    </div>
+  </section>
 
-    <a class="card" href="./mock-exam.html">
-      <div class="top"><span class="tag">全新第四套 · 31 题</span><span class="meta">27 单选 (54分) + 4 大题 (46分)</span></div>
-      <h2>JC4003 独立全真模拟卷</h2>
-      <p>与 Hiyori 三套卷完全不重题的 100 分独立新卷：手算友好数值、零跳跃逐数溯源解析、抓题眼→知识点→秒排步骤、31 道紧扣原题翻车点的变式快练与大题逐条自评。</p>
-      <div class="pills"><span>100% 全新不重题</span><span>13 专题考点清单</span><span>16 个交互滑块</span><span>变式快练</span></div>
-      <div class="go">进入独立模拟卷 →</div>
-    </a>
+  <section class="sec">
+    <div class="sechead">
+      <h2>JC4003 · 自然语言处理 (Natural Language Processing)</h2>
+      <span>13 组考纲 · 124 题 + 速通页</span>
+    </div>
+    <div class="cards">
+      <a class="card" href="./hiyori-v2.html">
+        <div class="top"><span class="tag hot">NLP 主力三刷 · 93 题</span><span class="meta">基础卷 + 变式 A + 变式 B</span></div>
+        <h3>NLP Hiyori-v2 三套卷优化版</h3>
+        <p>同题位一键切换基础卷 / 变式 A / 变式 B；补齐全部 54 道变式单选逐项排错、93 题零跳跃解析、抓题眼→知识点→秒排步骤、12 道大题手算表、13 专题 31 项考点清单与自适应交互滑块。</p>
+        <div class="pills"><span>93 题零跳跃详解</span><span>13 专题考点清单</span><span>抓题眼秒排步骤</span><span>自测锁题模式</span></div>
+        <div class="go">进入 NLP 三套卷 →</div>
+      </a>
 
-    <a class="card" href="./cram-sheet.html">
-      <div class="top"><span class="tag">速记参考</span><span class="meta">13 章双语速通 + 12 公式总表</span></div>
-      <h2>13 大考点考前速通与模拟卷</h2>
-      <p>按考纲 13 章提炼中英双语核心概念、高频公式速记卡、常见坑点清单及大题完整推演，适合考前最后 30 分钟快速通览。</p>
-      <div class="pills"><span>13 章双语速览</span><span>高频公式表</span><span>离线单页</span></div>
-      <div class="go">查看 13 章速通页 →</div>
-    </a>
+      <a class="card" href="./mock-exam.html">
+        <div class="top"><span class="tag">NLP 全新第四套 · 31 题</span><span class="meta">27 单选 (54分) + 4 大题 (46分)</span></div>
+        <h3>NLP 独立全真模拟卷</h3>
+        <p>与 Hiyori 三套卷完全不重题的 100 分独立新卷：手算友好数值、零跳跃逐数溯源解析、抓题眼秒排步骤、13 专题考点清单、31 道变式快练与大题逐条自评。</p>
+        <div class="pills"><span>100% 全新不重题</span><span>13 专题考点清单</span><span>16 个交互滑块</span><span>变式快练</span></div>
+        <div class="go">进入 NLP 独立模拟卷 →</div>
+      </a>
+
+      <a class="card" href="./cram-sheet.html">
+        <div class="top"><span class="tag">NLP 速记参考</span><span class="meta">13 章双语速通 + 12 公式总表</span></div>
+        <h3>NLP 13 大考点考前速通与模拟卷</h3>
+        <p>按考纲 13 章提炼中英双语核心概念、高频公式速记卡、常见坑点清单及大题完整推演，适合考前最后 30 分钟快速通览。</p>
+        <div class="pills"><span>13 章双语速览</span><span>高频公式表</span><span>离线单页</span></div>
+        <div class="go">查看 NLP 13 章速通页 →</div>
+      </a>
+    </div>
   </section>
 
   <div class="note">
-    <strong>手机刷题小贴士：</strong>答题进度、错题本、收藏和笔记均保存在你当前设备的浏览器本地（<code>localStorage</code>），建议直接用手机自带浏览器（Safari / Chrome）打开并添加到主屏幕，避免微信内置浏览器清理缓存。
+    <strong>手机刷题小贴士：</strong>每套卷的答题进度、错题本、收藏、笔记和考点清单勾选均保存在你当前设备的浏览器本地（<code>localStorage</code>），互不冲突。建议用手机自带浏览器（Safari / Chrome）打开并添加到主屏幕。
   </div>
 
-  <footer class="foot">JC4003 Natural Language Processing · 临时考前复习站</footer>
+  <footer class="foot">JC4001 Distributed Systems &amp; JC4003 NLP · 考前复习临时站</footer>
 </main>
 </body>
 </html>
