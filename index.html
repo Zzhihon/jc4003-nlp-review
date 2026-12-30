@@ -36,7 +36,7 @@ body{margin:0;font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFa
 .card.ds .go{color:var(--blue)}
 .note{margin-top:22px;background:#fff8eb;border:1px solid #f4deb3;color:#854613;border-radius:12px;padding:13px 16px;font-size:13.5px;line-height:1.7}
 .foot{margin-top:22px;text-align:center;color:var(--muted);font-size:12px}
-.sechead.kr{border-left-color:#745494}.card.kr:hover{border-color:#a585c7}.tag.krhot{background:#6a4b87;color:white}.kr .pills span{color:#684685;background:#f8f4fc;border-color:#e6dcef}.kr .go{color:#694689}
+.sechead.kr{border-left-color:#745494}.card.kr:hover{border-color:#a585c7}.tag.krhot{background:#6a4b87;color:white}.card.kr .tag:not(.krhot){color:#684685;background:#f3ecfa}.kr .pills span{color:#684685;background:#f8f4fc;border-color:#e6dcef}.kr .go{color:#694689}
 @media(max-width:560px){.sechead{align-items:flex-start;flex-direction:column;gap:3px}.sechead h2{line-height:1.45}.sechead span{font-size:12px}.card h3{font-size:17px}}
 </style>
 </head>
@@ -69,11 +69,19 @@ body{margin:0;font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFa
   <section class="sec">
     <div class="sechead kr">
       <h2>JC4002 · 知识表示 (Knowledge Representation)</h2>
-      <span>7 个专题 · 4 套卷</span>
+      <span>7 个专题 · 4 套卷 + 10 页速查</span>
     </div>
     <div class="cards">
+      <a class="card kr" href="./kr-cram.html">
+        <div class="top"><span class="tag krhot">KR 速查 + 四卷速练</span><span class="meta">10 页速查笔记 · 28 题原题 · 14 题易错自测</span></div>
+        <h3>知识表示 · 四卷速练与分步讲解</h3>
+        <p>按题型汇总 10 页考前速查笔记（支持分步讲解 / 考场写法切换与打印），附四套卷 28 道原题双语速练、互斥多子句 Prolog 模板、全英文 ALC 公理分类与 14 道易错自测。</p>
+        <div class="pills"><span>10 页速查笔记</span><span>四卷同题对练</span><span>分步 / 考场切换</span><span>14 题易错自测</span></div>
+        <div class="go">进入知识表示四卷速练 →</div>
+      </a>
+
       <a class="card kr" href="./kr-hiyori-v2.html">
-        <div class="top"><span class="tag krhot">KR 综合题 · 28 题</span><span class="meta">A / B / C / D 卷 · 每卷 100 分</span></div>
+        <div class="top"><span class="tag">KR 综合题 · 28 题</span><span class="meta">A / B / C / D 卷 · 每卷 100 分</span></div>
         <h3>知识表示 Hiyori-v2 四套模拟卷</h3>
         <p>英文题干逐段配中文。跟着表格标出量词的作用域，逐行核对归结证明，再用反模型检验蕴含。切换真值、逐个筛选列表元素，或调整会议时段，观察条件怎样改变结果。</p>
         <div class="pills"><span>分步解析与英文范答</span><span>逐项自评</span><span>35 道基础快练</span><span>7 道变式追问</span></div>
